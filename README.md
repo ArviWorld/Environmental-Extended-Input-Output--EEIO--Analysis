@@ -54,9 +54,9 @@ The workflow uses the **EXIOBASE 3.9.6** MRIO database and processes the system 
 
 ## Project Structure
 
-- `data/` – Raw and processed MRIO datasets (e.g., EXIOBASE tables, environmental extensions)
+- `data/` – Raw and processed MRIO datasets - IOT_2022_ixi.zip; md5:6284fd708ae0b0f3d37028e7bbcd0593 (e.g., EXIOBASE tables, environmental extensions). This is too large to upload in the Github. It is best to download the MRIO dataset using the instructions from this pymrio documentation link, ([https://pymrio.readthedocs.io/en/latest/notebooks/autodownload.html](https://pymrio.readthedocs.io/en/latest/notebooks/autodownload.html)) or the Zenodo Repository ([(https://zenodo.org/records/15689391)](https://zenodo.org/records/15689391))
 - `EEIO-report.Rmd` – RMarkdown file containing the full EEIO–MFA analysis
-- `EEIO-report.html` – Rendered HTML report with results and visualisations
+- `EEIO-report.zip` – Compressed the Rendered HTML report with results and visualisations into this Zip file
 - `README.md` – Project description and documentation
 
 ---
@@ -91,5 +91,6 @@ The workflow uses the **EXIOBASE 3.9.6** MRIO database and processes the system 
 ---
 
 ## Notes
+
 
 This project demonstrates a **reproducible EEIO–MFA workflow** for sustainability analytics using publicly available MRIO data and standard material flow accounting principles.
